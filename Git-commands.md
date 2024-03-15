@@ -1,1 +1,1 @@
-# COPY BASE ENVIRONMENT USING NAME MYENV: `conda create --name myenv --clone base`
+* COPY BASE ENVIRONMENT USING NAME MYENV: `conda create --name myenv --clone base`
